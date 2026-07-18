@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+<title>Strategic Air Command</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="overlay-start" class="overlay">
+    <div class="panel">
+      <h1>STRATEGIC AIR<br/>COMMAND</h1>
+      <p class="tagline">Take off. Reach altitude. Bomb the city into submission.</p>
+      <div class="controls-grid">
+        <div><kbd>&uarr;</kbd> / <kbd>W</kbd><span>Climb</span></div>
+        <div><kbd>&darr;</kbd> / <kbd>S</kbd><span>Dive</span></div>
+        <div><kbd>&rarr;</kbd> / <kbd>D</kbd><span>Throttle up</span></div>
+        <div><kbd>&larr;</kbd> / <kbd>A</kbd><span>Throttle down</span></div>
+        <div><kbd>SPACE</kbd><span>Drop bomb</span></div>
+        <div><kbd>B</kbd><span>Pickle stick of 20</span></div>
+        <div><kbd>P</kbd><span>Pause</span></div>
+      </div>
+      <button id="btn-start" class="btn">START ENGINE</button>
+      <p class="hint">Hold throttle up on the runway, then pull up to climb once you're fast enough. Hold climb or dive long enough and you'll loop all the way over and come out flying the other direction. Watch your speed — let it drop too low and you'll stall.</p>
+    </div>
+  </div>
+
+  <div id="overlay-pause" class="overlay hidden">
+    <div class="panel">
+      <h2>PAUSED</h2>
+      <button id="btn-resume" class="btn">RESUME</button>
+    </div>
+  </div>
+
+  <div id="overlay-end" class="overlay hidden">
+    <div class="panel">
+      <h2 id="end-title">MISSION FAILED</h2>
+      <p id="end-reason" class="tagline"></p>
+      <div class="stats" id="end-stats"></div>
+      <button id="btn-retry" class="btn">FLY AGAIN</button>
+    </div>
+  </div>
+
+  <div id="touch-controls" class="hidden">
+    <div class="touch-col left">
+      <button id="t-throttle-down" class="tbtn">THR-</button>
+      <button id="t-throttle-up" class="tbtn">THR+</button>
+    </div>
+    <div class="touch-col mid">
+      <button id="t-climb" class="tbtn">UP</button>
+      <button id="t-dive" class="tbtn">DOWN</button>
+    </div>
+    <div class="touch-col right">
+      <button id="t-bomb" class="tbtn bomb">BOMB</button>
+      <button id="t-stick" class="tbtn bomb">x20</button>
+    </div>
+  </div>
+
+  <script src="js/game.js"></script>
+</body>
+</html>
